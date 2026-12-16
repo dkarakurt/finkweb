@@ -504,7 +504,7 @@
   function paintDl() {
     var ok = adult.checked;
     dl.setAttribute('aria-disabled', ok ? 'false' : 'true');
-    hint.textContent = ok ? 'İndirme GitHub üzerinden başlar.' : 'İndirmek için 18 yaş onayı gerekli.';
+    hint.textContent = ok ? 'Google Play\'de açılır.' : 'İndirmek için 18 yaş onayı gerekli.';
   }
   if (adult && dl) {
     adult.addEventListener('change', paintDl);
