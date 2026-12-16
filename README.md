@@ -39,17 +39,17 @@ Sayfa uygulamanın kendisi gibi davranır ve örnek bir senaryo üzerinde gerçe
 4. **FinkRoom:** 90 saniye kaydırmanın altında akar. Sıfırda karar kartı çıkar; ikisi de Devam derse saat kırılır. Oda gerçekten çalışır: buzkıran gönderilebilir, mesaj yazılabilir.
 5. **FinkSnap:** 5 saniye görünür, sonra silinir.
 6. **FinkMeet ve İkinci Şans:** İkinize de 700 m içindeki kafeler; kibar veda şablonları.
-7. **Kapanış:** 18+ onayı ve **APK'yı indir**.
+7. **Kapanış:** 18+ onayı ve **Google Play'den indir**.
 
 ## İndirme düğmesi
 
 Düğme şu adrese gider:
 
 ```
-https://github.com/dkarakurt/blitzdate/releases/latest/download/fink.apk
+https://play.google.com/store/apps/details?id=com.finkapp.android&hl=tr
 ```
 
-Uygulama reposunda `fink.apk` dosyası içeren bir GitHub Release yayınlanınca çalışır. Adresi değiştirmek için `index.html` içinde `data-download` geçen satıra bak.
+Sayfa yeni sekmede açılır; düğme 18+ onayı verilmeden çalışmaz. Adresi değiştirmek için `index.html` içinde `data-download` geçen bağlantıyı ve sayfanın başındaki yapısal veride `downloadUrl` ile `installUrl` alanlarını güncelle.
 
 ## Kuralları güncellemek
 

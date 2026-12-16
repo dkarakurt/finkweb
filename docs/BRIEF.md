@@ -16,7 +16,8 @@ Kullanıcının kendi cevapları aynen alıntılandı; geri kalanı yazılmış 
 | 7 | Tek dünya mı, sahneler mi | **Yazılmış karar:** sahneler. Ürünün kendi ekranları sahnedir. |
 | 8 | Varlıklar | Tavşan logosu (uygulamadaki SVG), 8 hayvan ikonu (uygulamadaki SVG), Fredoka (Türkçe harfler eklenmiş sürüm) + Inter, gerçek ürün kuralları ve metinleri (isim listesi, 28 buzkıran, 3 veda şablonu). Görsel üretimi yok (anahtar yok ve gerek yok). |
 
-Ana eylem (kullanıcı): **"APK'yı indirsin"**. Tek etiket: **APK'yı indir**.
+Ana eylem (kullanıcı): **"APK'yı indirsin"**. Tek etiket: **Google Play'den indir**.
+(16 Aralık 2026: uygulama Google Play'de yayında; düğme artık APK yerine Play sayfasına gidiyor.)
 Yayın (kullanıcı): **"Önce önizleme"**.
 
 ## Grammar: Canlı yüzey (live surface)
@@ -42,7 +43,7 @@ Neden diğer yedisi kaybetti:
 4. Gerilim (DORUK): 90 saniye kaydırmanın altında akıyor, mesajlar doluyor, sıfır. Karar. İkiniz de Devam. Saat kırılıyor, sonsuz.
 5. Yakınlık: FinkSnap. 5 saniyelik canlı kare, gözünün önünde siliniyor.
 6. Sıcaklık: FinkMeet. İkinize de yürüme mesafesinde üç kafe. Ya istemezsen: İkinci Şans.
-7. Hazırlık: uygulamanın ilk adımı. 18+ onayı, APK'yı indir.
+7. Hazırlık: uygulamanın ilk adımı. 18+ onayı, Google Play'den indir.
 
 ## Duygu eğrisi
 
